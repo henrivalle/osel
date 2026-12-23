@@ -5,6 +5,9 @@ Versioning: see [policies/release.md](policies/release.md).
 
 ## [Unreleased]
 
+### Docs
+- **Evaluation config** lists every built-in metric, and **Metrics** has a `regex_match` example (#106).
+
 ## [0.1.0a7] — 2026-12-23
 
 ### Added
